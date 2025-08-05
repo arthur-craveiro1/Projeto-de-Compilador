@@ -1,0 +1,14 @@
+================================ Tabela de Simbolos =============================
+=================================================================================
+|        Nome ID       |   Escopo   | Tipo Dado  |     Tipo ID     |   Linhas   |
+=================================================================================
+| main                 | GLOBAL     | VOID       | FUNCAO          | 11         |
+| input                | GLOBAL     | INT        | FUNCAO          | 0 13 13 13 13 |
+| output               | GLOBAL     | VOID       | FUNCAO          | 0          |
+| u                    | gcd        | INT        | PARAMETRO       | 4 6 7 7 14 6 7 7 14 |
+| v                    | gcd        | INT        | PARAMETRO       | 4 6 7 7 7 6 7 7 7 |
+| x                    | main       | INT        | VARIAVEL        | 12 13 14 13 14 |
+| y                    | main       | INT        | VARIAVEL        | 12 13 14 13 14 |
+| z                    | main       | INT        | VARIAVEL        | 12         |
+| gcd                  | GLOBAL     | INT        | FUNCAO          | 4 7 14 7 14 |
+=================================================================================

@@ -1,0 +1,63 @@
+nops 0
+nops 0
+jump 38
+store $fp $ra 1
+addi $sp $sp 1
+addi $sp $sp 1
+addi $sp $sp 1
+load $t0 $fp 3
+loadI $t1 0
+bne $t0 $t1 13
+load $t0 $fp 2
+addi $ret $t0 0
+jump 36
+load $t0 $fp 3
+load $t1 $fp 2
+load $t2 $fp 2
+load $t3 $fp 3
+div $t4 $t2 $t3
+load $t2 $fp 3
+mult $t3 $t4 $t2
+sub $t2 $t1 $t3
+store $sp $t0 0
+addi $sp $sp 1
+store $sp $t2 0
+addi $sp $sp 1
+store $sp $fp 0
+addi $fp $sp 0
+addi $sp $sp 1
+store $fp $t2 3
+store $fp $t0 2
+jal $ra 3
+addi $sp $fp 0
+load $fp $fp 0
+subi $sp $sp 1
+subi $sp $sp 1
+addi $ret $ret 0
+load $ra $fp 1
+jumpreg $ra $zero 0
+addi $sp $sp 1
+addi $sp $sp 1
+addi $sp $sp 1
+in $ret 0
+store $fp $ret 0
+in $ret 0
+store $fp $ret 1
+load $t0 $fp 0
+load $t1 $fp 1
+store $sp $t0 0
+addi $sp $sp 1
+store $sp $t1 0
+addi $sp $sp 1
+store $sp $fp 0
+addi $fp $sp 0
+addi $sp $sp 1
+store $fp $t1 3
+store $fp $t0 2
+jal $ra 3
+addi $sp $fp 0
+load $fp $fp 0
+subi $sp $sp 1
+subi $sp $sp 1
+out $ret 0
+halt 0

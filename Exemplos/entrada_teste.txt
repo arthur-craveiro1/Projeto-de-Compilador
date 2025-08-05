@@ -1,0 +1,12 @@
+void teste(void){
+    int vet[5]; int i;
+    i =0;
+    while(i!=3){
+        i= i+1;
+    }
+}
+int main(void){
+    int x;
+    x=0;
+    return x;
+}
